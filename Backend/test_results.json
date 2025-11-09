@@ -1,0 +1,92 @@
+[
+  {
+    "test": "Health Check",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Valid Query: What are the symptoms of type ...",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Valid Query: How is high blood pressure dia...",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Valid Query: What causes migraine headaches...",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Abstention: What is the treatment protocol...",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Abstention: How do you perform open-heart ...",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Abstention: What are the molecular mechani...",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Abstention: What is the recipe for making ...",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Upload Short Document",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Document Query: What is the patient's chief co...",
+    "passed": false,
+    "details": ""
+  },
+  {
+    "test": "Document Query: What treatment was recommended...",
+    "passed": false,
+    "details": ""
+  },
+  {
+    "test": "Document Query: What is the diagnosis?...",
+    "passed": false,
+    "details": ""
+  },
+  {
+    "test": "Document Query: What is the capital of France?...",
+    "passed": false,
+    "details": ""
+  },
+  {
+    "test": "Upload Long Document",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Session Management",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Edge Case: Empty question",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Edge Case: Very short question",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "test": "Edge Case: Invalid session ID",
+    "passed": true,
+    "details": ""
+  }
+]

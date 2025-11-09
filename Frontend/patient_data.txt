@@ -1,0 +1,10 @@
+Test,Result,Unit,Reference Range,Flag
+WBC (Total),12.5,K/uL,4.5 - 11.0,H
+Neutrophils,75,%,40 - 70,H
+Hemoglobin (Hgb),13.8,g/dL,13.5 - 17.5,
+Platelets,185,K/uL,150 - 450,
+Glucose (Fasting),188,mg/dL,70 - 100,H
+BUN,28,mg/dL,7 - 20,H
+Creatinine,1.9,mg/dL,0.6 - 1.2,H
+Potassium,5.5,mmol/L,3.5 - 5.1,H
+Note:,Leukocytosis with a left shift is present. Hyperglycemia and worsening renal function noted.,,,
